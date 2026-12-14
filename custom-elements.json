@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0.0",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "signal-interlock/signal-interlock.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeSignalInterlock",
+          "tagName": "chromaforge-signal-interlock",
+          "customElement": true,
+          "description": "A relay flash and lever lead the change from hold to clear.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-signal-interlock",
+          "declaration": {
+            "name": "ChromaforgeSignalInterlock",
+            "module": "signal-interlock/signal-interlock.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "arrival-repeater/arrival-repeater.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeArrivalRepeater",
+          "tagName": "chromaforge-arrival-repeater",
+          "customElement": true,
+          "description": "A split-flap display and short phosphor scan follow each minute update.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-arrival-repeater",
+          "declaration": {
+            "name": "ChromaforgeArrivalRepeater",
+            "module": "arrival-repeater/arrival-repeater.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "brake-dial/brake-dial.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeBrakeDial",
+          "tagName": "chromaforge-brake-dial",
+          "customElement": true,
+          "description": "A damped gauge needle follows the brake pressure set on a native range.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-brake-dial",
+          "declaration": {
+            "name": "ChromaforgeBrakeDial",
+            "module": "brake-dial/brake-dial.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "route-diverter/route-diverter.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeRouteDiverter",
+          "tagName": "chromaforge-route-diverter",
+          "customElement": true,
+          "description": "Select a junction and see the track light travel behind the lever.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-route-diverter",
+          "declaration": {
+            "name": "ChromaforgeRouteDiverter",
+            "module": "route-diverter/route-diverter.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "dwell-timer/dwell-timer.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeDwellTimer",
+          "tagName": "chromaforge-dwell-timer",
+          "customElement": true,
+          "description": "Start, pause, and reset a live countdown. A ring follows the remaining time.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-dwell-timer",
+          "declaration": {
+            "name": "ChromaforgeDwellTimer",
+            "module": "dwell-timer/dwell-timer.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "door-cycle/door-cycle.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeDoorCycle",
+          "tagName": "chromaforge-door-cycle",
+          "customElement": true,
+          "description": "Opposing leaves slide around a warm illuminated threshold.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-door-cycle",
+          "declaration": {
+            "name": "ChromaforgeDoorCycle",
+            "module": "door-cycle/door-cycle.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "platform-selector/platform-selector.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgePlatformSelector",
+          "tagName": "chromaforge-platform-selector",
+          "customElement": true,
+          "description": "A backlit mechanical carriage travels between four platform numbers.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-platform-selector",
+          "declaration": {
+            "name": "ChromaforgePlatformSelector",
+            "module": "platform-selector/platform-selector.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "traction-meter/traction-meter.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "ChromaforgeTractionMeter",
+          "tagName": "chromaforge-traction-meter",
+          "customElement": true,
+          "description": "A signed range drives a shuttle from regeneration through neutral to drive.",
+          "events": [
+            {
+              "name": "transit-change"
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "chromaforge-traction-meter",
+          "declaration": {
+            "name": "ChromaforgeTractionMeter",
+            "module": "traction-meter/traction-meter.js"
+          }
+        }
+      ]
+    }
+  ]
+}
