@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/chromaforge-transit-ui-arrival-repeater",
+  "version": "1.0.0",
+  "description": "A split-flap display and short phosphor scan follow each minute update.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chromaforge-transit-ui.git",
+    "directory": "arrival-repeater"
+  },
+  "homepage": "https://brajesh31-dev.github.io/chromaforge-transit-ui/arrival-repeater/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/issues"
+  },
+  "exports": "./arrival-repeater.js",
+  "files": [
+    "arrival-repeater.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "transit",
+    "accessible",
+    "ui"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
