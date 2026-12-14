@@ -1,0 +1,36 @@
+{
+  "name": "@brajesh31-dev/chromaforge-transit-ui-door-cycle",
+  "version": "1.0.0",
+  "description": "Opposing leaves slide around a warm illuminated threshold.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chromaforge-transit-ui.git",
+    "directory": "door-cycle"
+  },
+  "homepage": "https://brajesh31-dev.github.io/chromaforge-transit-ui/door-cycle/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/issues"
+  },
+  "exports": "./door-cycle.js",
+  "files": [
+    "door-cycle.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "transit",
+    "accessible",
+    "ui"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
