@@ -1,0 +1,61 @@
+{
+  "name": "@brajesh31-dev/chromaforge-transit-ui",
+  "version": "1.0.0",
+  "description": "Eight browser-native cel-animated transit instruments for the open web.",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chromaforge-transit-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/chromaforge-transit-ui/",
+  "bugs": {
+    "url": "https://github.com/brajesh31-dev/chromaforge-transit-ui/issues"
+  },
+  "exports": {
+    ".": "./chromaforge-transit-ui.js",
+    "./signal-interlock": "./signal-interlock/signal-interlock.js",
+    "./arrival-repeater": "./arrival-repeater/arrival-repeater.js",
+    "./brake-dial": "./brake-dial/brake-dial.js",
+    "./route-diverter": "./route-diverter/route-diverter.js",
+    "./dwell-timer": "./dwell-timer/dwell-timer.js",
+    "./door-cycle": "./door-cycle/door-cycle.js",
+    "./platform-selector": "./platform-selector/platform-selector.js",
+    "./traction-meter": "./traction-meter/traction-meter.js"
+  },
+  "files": [
+    "chromaforge-transit-ui.js",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "custom-elements.json",
+    "signal-interlock/signal-interlock.js",
+    "arrival-repeater/arrival-repeater.js",
+    "brake-dial/brake-dial.js",
+    "route-diverter/route-diverter.js",
+    "dwell-timer/dwell-timer.js",
+    "door-cycle/door-cycle.js",
+    "platform-selector/platform-selector.js",
+    "traction-meter/traction-meter.js"
+  ],
+  "keywords": [
+    "web-components",
+    "animation",
+    "transit",
+    "accessible",
+    "ui"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "test:browser": "node test/browser.cjs"
+  }
+}
