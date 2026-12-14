@@ -1,0 +1,3 @@
+# Chromaforge Transit UI
+
+See [llms.txt](llms.txt) for the project and component index.
