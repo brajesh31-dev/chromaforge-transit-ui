@@ -1,0 +1,28 @@
+name: Feature request
+description: Describe a useful task that existing transit UI controls do not cover
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: Use only fictional routes and readings. Do not include real infrastructure details or credentials.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "What is the user trying to do, and in which host interface?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: "Which existing instrument is closest and where does it fall short?"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: "What should count as success in text, keyboard, mobile, and reduced motion?"
+    validations:
+      required: true
