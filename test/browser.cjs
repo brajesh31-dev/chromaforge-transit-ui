@@ -139,6 +139,18 @@ const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=u
     const registered=await page.evaluate(tags=>tags.filter(t=>customElements.get(t)),components.map(tag));
     assert.deepEqual(registered,slug==='umbrella'?components.map(tag):[tag(slug)],slug+' registered tags');
   }
+  const hostDemo=await page.goto(host+'/examples/dispatch-log/');
+  assert.equal(hostDemo.status(),200);
+  assert.equal(await page.locator('#latest').textContent(),'No actions logged.');
+  await page.locator('chromaforge-route-diverter').getByRole('button',{name:'South'}).press('Enter');
+  assert.equal(await page.locator('#latest').textContent(),'Preview route: south');
+  await page.locator('chromaforge-platform-selector').getByRole('button',{name:'Platform 04'}).press('Enter');
+  assert.equal(await page.locator('#latest').textContent(),'Preview platform: 4');
+  await page.locator('chromaforge-dwell-timer').getByRole('button',{name:'Start hold'}).press('Enter');
+  assert.match(await page.locator('#latest').textContent(),/^Dwell start/);
+  assert.equal(await page.locator('#entries li').count(),3);
+  await page.getByRole('button',{name:'Clear local log'}).press('Enter');
+  assert.equal(await page.locator('#entries li').count(),0);
   assert.deepEqual(errors,[]);
   console.log('PASS: eight real keyboard controls and eight independent phone routes; signal/door state, damped brake motion, working timer, reduced-motion tap/range, and nine checksum-verified offline installs.');
  }finally{
