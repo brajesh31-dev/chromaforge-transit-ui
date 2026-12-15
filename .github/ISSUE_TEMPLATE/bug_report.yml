@@ -1,0 +1,28 @@
+name: Bug report
+description: Report an incorrect native state, animation, deployment, or package outcome
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Use only fictional routes and readings. Do not include real infrastructure details or credentials.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: "Give the exact route, package version or source commit."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: "Describe fictional input steps; include keyboard, touch or pointer and the motion setting."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: "Which differed from expectation: output, event, drawing, or standalone install?"
+    validations:
+      required: true
