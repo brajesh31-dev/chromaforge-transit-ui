@@ -1,14 +1,24 @@
 # Traction Meter
 
-A signed range drives a shuttle from regeneration through neutral to drive.
+A signed range with separate animated drive and regeneration beams.
 
-[Standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/traction-meter/) · [Component API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md)
+## Try it
+
+[Live standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/traction-meter/)
+
+Focus the range and move from Home through zero to End. The label differentiates REGEN, neutral and DRIVE without requiring the colored beam.
+
+## Embed it
+
+Serve JavaScript over HTTP. If you copied this module beside your page, use:
 
 ~~~html
-<script type="module" src="https://brajesh31-dev.github.io/chromaforge-transit-ui/traction-meter/traction-meter.js"></script>
+<script type="module" src="./traction-meter.js"></script>
 <chromaforge-traction-meter></chromaforge-traction-meter>
 ~~~
 
-Use the native controls via keyboard, mouse or touch. Public state: `effort: −100 to 100; mode (read-only)`. The bubbling `transit-change` event carries `{effort, mode}`. Programmatic property setters are silent.
+For bundlers choose the independent package `@brajesh31-dev/chromaforge-transit-ui-traction-meter` or the umbrella subpath `@brajesh31-dev/chromaforge-transit-ui/traction-meter`, not both. See the [installation guide](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/installation.md) for checksum and scoped registry guidance.
 
-Independent package: `@brajesh31-dev/chromaforge-transit-ui-traction-meter`. Verify the channel and version before remote installation, or use a checksum-verified local archive. Original work © Brajesh Kumar · [MIT](LICENSE).
+## State and callbacks
+
+Set or read `effort` from −100 to 100; `mode` is derived and read-only. A native input commitment emits `{effort,mode}`. The meter renders a visual intent, not an engineering measure. Listen to the bubbling composed `transit-change` event on the component or nearest relevant host. See the [complete API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md) and [accessibility checklist](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/accessibility.md). Original art and code by Brajesh Kumar; [MIT](LICENSE).
