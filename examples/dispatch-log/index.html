@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chromaforge Transit · Fictional dispatch log</title>
+<style>
+:root { color-scheme: dark; color: #f9e5b5; background: #101a23; font: 1rem/1.55 system-ui,sans-serif; }
+body { max-width: 70rem; padding: 1rem; margin: 0 auto; }
+a { color: #ffd573; }
+section { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); align-items: start; }
+.panel-log { padding: 1rem; border: 1px solid #a98153; border-radius: .5rem; background: #192836; }
+button { font: inherit; min-height: 2.75rem; padding-inline: .75rem; }
+button:focus-visible { outline: 3px solid #ffd573; }
+</style>
+</head>
+<body>
+<main>
+<p><a href="../../index.html">Night workbench</a> · <a href="../../docs/components.md">Component API</a></p>
+<h1>Fictional dispatch log</h1>
+<p>Try a platform number, route choice, or short dwell hold. The components manage their own state and dispatch committed actions. This example only shows a local history, with no dispatch system or network connection.</p>
+<section id="controls" aria-label="Fictional controls">
+<chromaforge-route-diverter></chromaforge-route-diverter>
+<chromaforge-platform-selector></chromaforge-platform-selector>
+<chromaforge-dwell-timer></chromaforge-dwell-timer>
+</section>
+<div class="panel-log">
+<h2>Recent actions</h2>
+<p id="latest" role="status">No actions logged.</p>
+<ol id="entries"></ol>
+<button type="button" id="clear">Clear local log</button>
+</div>
+</main>
+<script type="module">
+import '../../route-diverter/route-diverter.js';
+import '../../platform-selector/platform-selector.js';
+import '../../dwell-timer/dwell-timer.js';
+
+const controls = document.querySelector('#controls');
+const latest = document.querySelector('#latest');
+const entries = document.querySelector('#entries');
+
+controls.addEventListener('transit-change', ({target, detail}) => {
+  let message;
+  if (target.localName === 'chromaforge-route-diverter') message = 'Preview route: ' + detail.route;
+  if (target.localName === 'chromaforge-platform-selector') message = 'Preview platform: ' + detail.platform;
+  if (target.localName === 'chromaforge-dwell-timer') message = 'Dwell ' + detail.reason + ' (' + detail.seconds + ' s)';
+  if (!message) return;
+  latest.textContent = message;
+  const entry = document.createElement('li');
+  entry.textContent = message;
+  entries.prepend(entry);
+  if (entries.children.length > 8) entries.lastElementChild.remove();
+});
+
+document.querySelector('#clear').addEventListener('click', () => {
+  entries.replaceChildren();
+  latest.textContent = 'No actions logged.';
+});
+</script>
+</body>
+</html>
