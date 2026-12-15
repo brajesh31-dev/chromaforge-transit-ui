@@ -1,14 +1,24 @@
 # Route Diverter
 
-Select a junction and see the track light travel behind the lever.
+Choose one of three fictional branches; trace a light through the chosen path.
 
-[Standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/route-diverter/) · [Component API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md)
+## Try it
+
+[Live standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/route-diverter/)
+
+Tab to South and press Enter. Verify South text and the selected state before following the track glow. Try fast switches between branches and the same thing with reduced motion.
+
+## Embed it
+
+Serve JavaScript over HTTP. If you copied this module beside your page, use:
 
 ~~~html
-<script type="module" src="https://brajesh31-dev.github.io/chromaforge-transit-ui/route-diverter/route-diverter.js"></script>
+<script type="module" src="./route-diverter.js"></script>
 <chromaforge-route-diverter></chromaforge-route-diverter>
 ~~~
 
-Use the native controls via keyboard, mouse or touch. Public state: `route: north | center | south`. The bubbling `transit-change` event carries `{route}`. Programmatic property setters are silent.
+For bundlers choose the independent package `@brajesh31-dev/chromaforge-transit-ui-route-diverter` or the umbrella subpath `@brajesh31-dev/chromaforge-transit-ui/route-diverter`, not both. See the [installation guide](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/installation.md) for checksum and scoped registry guidance.
 
-Independent package: `@brajesh31-dev/chromaforge-transit-ui-route-diverter`. Verify the channel and version before remote installation, or use a checksum-verified local archive. Original work © Brajesh Kumar · [MIT](LICENSE).
+## State and callbacks
+
+Set `route` to north, center, or south; a user choice emits `{route}`. This is intentionally separate from actual transit routing. Listen to the bubbling composed `transit-change` event on the component or nearest relevant host. See the [complete API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md) and [accessibility checklist](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/accessibility.md). Original art and code by Brajesh Kumar; [MIT](LICENSE).
