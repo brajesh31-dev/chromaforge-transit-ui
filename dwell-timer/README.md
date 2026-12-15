@@ -1,14 +1,24 @@
 # Dwell Timer
 
-Start, pause, and reset a live countdown. A ring follows the remaining time.
+An in-browser countdown with ready, holding, paused, and completed states.
 
-[Standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/dwell-timer/) · [Component API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md)
+## Try it
+
+[Live standalone demo](https://brajesh31-dev.github.io/chromaforge-transit-ui/dwell-timer/)
+
+Start, pause, and reset via visible buttons. Try a one-second duration: completion emits once; the output remains useful without the indicator ring.
+
+## Embed it
+
+Serve JavaScript over HTTP. If you copied this module beside your page, use:
 
 ~~~html
-<script type="module" src="https://brajesh31-dev.github.io/chromaforge-transit-ui/dwell-timer/dwell-timer.js"></script>
+<script type="module" src="./dwell-timer.js"></script>
 <chromaforge-dwell-timer></chromaforge-dwell-timer>
 ~~~
 
-Use the native controls via keyboard, mouse or touch. Public state: `duration: 1–120; seconds, running; start(), pause(), reset()`. The bubbling `transit-change` event carries `{seconds, running, reason}`. Programmatic property setters are silent.
+For bundlers choose the independent package `@brajesh31-dev/chromaforge-transit-ui-dwell-timer` or the umbrella subpath `@brajesh31-dev/chromaforge-transit-ui/dwell-timer`, not both. See the [installation guide](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/installation.md) for checksum and scoped registry guidance.
 
-Independent package: `@brajesh31-dev/chromaforge-transit-ui-dwell-timer`. Verify the channel and version before remote installation, or use a checksum-verified local archive. Original work © Brajesh Kumar · [MIT](LICENSE).
+## State and callbacks
+
+Configure `duration` in 1–120 seconds. Read `seconds` and `running`; use `start()`, `pause()`, or `reset()` as actions. The event reports `{seconds,running,reason}`. This UI timer is not an operational schedule. Listen to the bubbling composed `transit-change` event on the component or nearest relevant host. See the [complete API](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/components.md) and [accessibility checklist](https://github.com/brajesh31-dev/chromaforge-transit-ui/blob/main/docs/accessibility.md). Original art and code by Brajesh Kumar; [MIT](LICENSE).
